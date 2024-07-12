@@ -1,4 +1,4 @@
-# Country
+# 国家或地区
 
 Country 字段标注了 IP 所属的国家或地区，参考标准为 [ISO-3166-1](https://en.wikipedia.org/wiki/ISO_3166-1)
 
