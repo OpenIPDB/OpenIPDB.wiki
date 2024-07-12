@@ -14,6 +14,12 @@ Country 字段标注了 IP 所属的国家或地区，参考标准为 [ISO-3166-
 |中国澳门|澳门特别行政区|澳门特别行政区|
 |台湾|台湾|参见 https://www.iso.org/obp/ui/#iso:code:3166:TW|
 
-## 2. 非国别地址标注
+## 2. 保留地址标注
 
-待制定
+针对保留 IP 地址段，参考标准 [Reserved_IP_addresses](https://en.wikipedia.org/wiki/Reserved_IP_addresses)，字段命名规则统一如下：
+
+|country|province|city|
+|---|---|---|
+|保留地址|保留地址||
+|私有网络|私有网络||
+|本机网络|本机网络||
