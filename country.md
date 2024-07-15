@@ -43,3 +43,12 @@ start,end,country,province
 233.252.0.0,233.252.0.255,保留地址,保留地址
 240.0.0.0,255.255.255.255,保留地址,保留地址
 ```
+
+## 3. 权威名单标注
+
+使用各大云厂商数据进行补充，名单如下
+
+|Name|API|
+|---|---|
+|Amazon AWS|https://ip-ranges.amazonaws.com/ip-ranges.json|
+|GitHub|https://api.github.com/meta|
